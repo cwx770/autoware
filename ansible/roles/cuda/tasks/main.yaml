@@ -58,13 +58,13 @@
     update_cache: true
   when: cuda_architecture.stdout == "x86_64"
 
-- name: Install cuda-drivers
-  become: true
-  ansible.builtin.apt:
-    name:
-      - nvidia-open
-    update_cache: true
-  when: cuda_install_drivers | bool
+# - name: Install cuda-drivers
+#   become: true
+#   ansible.builtin.apt:
+#     name:
+#       - nvidia-open
+#     update_cache: true
+#   when: cuda_install_drivers | bool
 
 - name: Add PATH to .bashrc
   become: true
